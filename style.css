@@ -941,8 +941,9 @@ nav a:hover::after { width: 100%; }
     text-align: center;
 }
 
-.logo-mar{
+.logo-mar {
     max-height: 160px !important;
+    width: auto;
 }
 
 .clients-slider {
